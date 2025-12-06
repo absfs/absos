@@ -37,3 +37,8 @@ Thumbs.db
 coverage.txt
 coverage.html
 *.coverprofile
+
+# Claude Code files
+.claude/
+CLAUDE.md
+.project_meta/
